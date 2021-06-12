@@ -8,7 +8,7 @@ Replaced spade connectors on PCA end with JST-XH 2-pin connector.
 * $40 USD at time of purchase.
 
 # Homing Alg
-* Implemented as macro in [CNC.js]()
+* Implemented as macro in [CNCjs](https://cnc.js.org/)
 * Macro source in repo.
 
 
