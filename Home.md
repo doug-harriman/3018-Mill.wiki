@@ -10,5 +10,7 @@ Replaced spade connectors on PCA end with JST-XH 2-pin connector.
 # Homing Alg
 * Implemented as macro in [CNCjs](https://cnc.js.org/)
 * Macro source in repo.
+* [CNCjs macro docs](https://github.com/cncjs/CNCjs-Macros).
+
 
 
