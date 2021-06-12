@@ -1,7 +1,14 @@
-Homing plate:
+# Homing Plate
+* [Makerparts XYZ Touch Probe Basic](https://makerparts.ca/products/makerparts-xyz-touch-plate)
+* $37 CAD at time of purchase.  $16 S&H (yikes!)
 
-Connector:
+# Connector
+Replaced spade connectors on PCA end with JST-XH 2-pin connector.
+* [Connector & Crip Tool Kit](https://www.amazon.com/gp/product/B07ZK5F8HP/)
+* $40 USD at time of purchase.
 
-
+# Homing Alg
+* Implemented as macro in [CNC.js]()
+* Macro source in repo.
 
 
